@@ -62,15 +62,18 @@ fun main() {
 
 ```kotlin
 fun main() {
-    
-    var entrada_fahrenheit = 77
-    
-    // C = (F - 32) * 5/9
-    var C = (entrada_fahrenheit - 32) * 5/9
-    
-    print(C)
-    
+
+    var distancia = 240.0
+    var consumo = 12.0
+
+    var litros = distancia / consumo
+
+    print("A quantidade de combustível gasta na viagem é de ")
+    print(litros)
+    print(" litros")
+
 }
+
 
 ```
 
